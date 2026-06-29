@@ -1,0 +1,24 @@
+name: Feature request
+description: Propose a scoped improvement and explain its user value.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: Who needs this and what problem would it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Proposed scope
+      description: Describe the smallest useful version and what is out of scope.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data-source impact
+      description: Identify any new data, license, attribution, or update requirements.

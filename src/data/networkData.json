@@ -1,0 +1,2207 @@
+{
+  "lines": [
+    {
+      "id": "ginza",
+      "code": "G",
+      "nameEn": "Ginza Line",
+      "nameJa": "銀座線",
+      "nameZh": "银座线",
+      "color": "#f39700",
+      "stations": [
+        {
+          "id": "shibuya",
+          "nameEn": "Shibuya",
+          "nameJa": "渋谷",
+          "nameZh": "涩谷",
+          "code": "G-01"
+        },
+        {
+          "id": "omotesando",
+          "nameEn": "Omotesando",
+          "nameJa": "表参道",
+          "nameZh": "表参道",
+          "code": "G-02"
+        },
+        {
+          "id": "gaiemmae",
+          "nameEn": "Gaiemmae",
+          "nameJa": "外苑前",
+          "nameZh": "外苑前",
+          "code": "G-03"
+        },
+        {
+          "id": "aoyama-itchome",
+          "nameEn": "Aoyama-itchome",
+          "nameJa": "青山一丁目",
+          "nameZh": "青山一丁目",
+          "code": "G-04"
+        },
+        {
+          "id": "akasaka-mitsuke",
+          "nameEn": "Akasaka-mitsuke",
+          "nameJa": "赤坂見附",
+          "nameZh": "赤坂见附",
+          "code": "G-05"
+        },
+        {
+          "id": "tameike-sanno",
+          "nameEn": "Tameike-sanno",
+          "nameJa": "溜池山王",
+          "nameZh": "溜池山王",
+          "code": "G-06"
+        },
+        {
+          "id": "toranomon",
+          "nameEn": "Toranomon",
+          "nameJa": "虎ノ門",
+          "nameZh": "虎ノ門",
+          "code": "G-07"
+        },
+        {
+          "id": "shimbashi",
+          "nameEn": "Shimbashi",
+          "nameJa": "新橋",
+          "nameZh": "新橋",
+          "code": "G-08"
+        },
+        {
+          "id": "ginza",
+          "nameEn": "Ginza",
+          "nameJa": "銀座",
+          "nameZh": "银座",
+          "code": "G-09"
+        },
+        {
+          "id": "kyobashi",
+          "nameEn": "Kyobashi",
+          "nameJa": "京橋",
+          "nameZh": "京橋",
+          "code": "G-10"
+        },
+        {
+          "id": "nihombashi",
+          "nameEn": "Nihombashi",
+          "nameJa": "日本橋",
+          "nameZh": "日本桥",
+          "code": "G-11"
+        },
+        {
+          "id": "mitsukoshimae",
+          "nameEn": "Mitsukoshimae",
+          "nameJa": "三越前",
+          "nameZh": "三越前",
+          "code": "G-12"
+        },
+        {
+          "id": "kanda",
+          "nameEn": "Kanda",
+          "nameJa": "神田",
+          "nameZh": "神田",
+          "code": "G-13"
+        },
+        {
+          "id": "suehirocho",
+          "nameEn": "Suehirocho",
+          "nameJa": "末広町",
+          "nameZh": "末広町",
+          "code": "G-14"
+        },
+        {
+          "id": "ueno-hirokoji",
+          "nameEn": "Ueno-hirokoji",
+          "nameJa": "上野広小路",
+          "nameZh": "上野広小路",
+          "code": "G-15"
+        },
+        {
+          "id": "ueno",
+          "nameEn": "Ueno",
+          "nameJa": "上野",
+          "nameZh": "上野",
+          "code": "G-16"
+        },
+        {
+          "id": "inaricho",
+          "nameEn": "Inaricho",
+          "nameJa": "稲荷町",
+          "nameZh": "稲荷町",
+          "code": "G-17"
+        },
+        {
+          "id": "tawaramachi",
+          "nameEn": "Tawaramachi",
+          "nameJa": "田原町",
+          "nameZh": "田原町",
+          "code": "G-18"
+        },
+        {
+          "id": "asakusa",
+          "nameEn": "Asakusa",
+          "nameJa": "浅草",
+          "nameZh": "浅草",
+          "code": "G-19"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "marunouchi",
+      "code": "M",
+      "nameEn": "Marunouchi Line",
+      "nameJa": "丸ノ内線",
+      "nameZh": "丸之内线",
+      "color": "#e60012",
+      "stations": [
+        {
+          "id": "ogikubo",
+          "nameEn": "Ogikubo",
+          "nameJa": "荻窪",
+          "nameZh": "荻窪",
+          "code": "M-01"
+        },
+        {
+          "id": "minami-asagaya",
+          "nameEn": "Minami-asagaya",
+          "nameJa": "南阿佐ケ谷",
+          "nameZh": "南阿佐ケ谷",
+          "code": "M-02"
+        },
+        {
+          "id": "shin-koenji",
+          "nameEn": "Shin-koenji",
+          "nameJa": "新高円寺",
+          "nameZh": "新高円寺",
+          "code": "M-03"
+        },
+        {
+          "id": "higashi-koenji",
+          "nameEn": "Higashi-koenji",
+          "nameJa": "東高円寺",
+          "nameZh": "東高円寺",
+          "code": "M-04"
+        },
+        {
+          "id": "shin-nakano",
+          "nameEn": "Shin-nakano",
+          "nameJa": "新中野",
+          "nameZh": "新中野",
+          "code": "M-05"
+        },
+        {
+          "id": "nakano-sakaue",
+          "nameEn": "Nakano-sakaue",
+          "nameJa": "中野坂上",
+          "nameZh": "中野坂上",
+          "code": "M-06"
+        },
+        {
+          "id": "nishi-shinjuku",
+          "nameEn": "Nishi-shinjuku",
+          "nameJa": "西新宿",
+          "nameZh": "西新宿",
+          "code": "M-07"
+        },
+        {
+          "id": "shinjuku",
+          "nameEn": "Shinjuku",
+          "nameJa": "新宿",
+          "nameZh": "新宿",
+          "code": "M-08"
+        },
+        {
+          "id": "shinjuku-sanchome",
+          "nameEn": "Shinjuku-sanchome",
+          "nameJa": "新宿三丁目",
+          "nameZh": "新宿三丁目",
+          "code": "M-09"
+        },
+        {
+          "id": "shinjuku-gyoemmae",
+          "nameEn": "Shinjuku-gyoemmae",
+          "nameJa": "新宿御苑前",
+          "nameZh": "新宿御苑前",
+          "code": "M-10"
+        },
+        {
+          "id": "yotsuya-sanchome",
+          "nameEn": "Yotsuya-sanchome",
+          "nameJa": "四谷三丁目",
+          "nameZh": "四谷三丁目",
+          "code": "M-11"
+        },
+        {
+          "id": "yotsuya",
+          "nameEn": "Yotsuya",
+          "nameJa": "四ツ谷",
+          "nameZh": "四谷",
+          "code": "M-12"
+        },
+        {
+          "id": "akasaka-mitsuke",
+          "nameEn": "Akasaka-mitsuke",
+          "nameJa": "赤坂見附",
+          "nameZh": "赤坂见附",
+          "code": "M-13"
+        },
+        {
+          "id": "kokkai-gijidomae",
+          "nameEn": "Kokkai-gijidomae",
+          "nameJa": "国会議事堂前",
+          "nameZh": "国会議事堂前",
+          "code": "M-14"
+        },
+        {
+          "id": "kasumigaseki",
+          "nameEn": "Kasumigaseki",
+          "nameJa": "霞ケ関",
+          "nameZh": "霞关",
+          "code": "M-15"
+        },
+        {
+          "id": "ginza",
+          "nameEn": "Ginza",
+          "nameJa": "銀座",
+          "nameZh": "银座",
+          "code": "M-16"
+        },
+        {
+          "id": "tokyo",
+          "nameEn": "Tokyo",
+          "nameJa": "東京",
+          "nameZh": "东京",
+          "code": "M-17"
+        },
+        {
+          "id": "otemachi",
+          "nameEn": "Otemachi",
+          "nameJa": "大手町",
+          "nameZh": "大手町",
+          "code": "M-18"
+        },
+        {
+          "id": "awajicho",
+          "nameEn": "Awajicho",
+          "nameJa": "淡路町",
+          "nameZh": "淡路町",
+          "code": "M-19"
+        },
+        {
+          "id": "ochanomizu",
+          "nameEn": "Ochanomizu",
+          "nameJa": "御茶ノ水",
+          "nameZh": "御茶ノ水",
+          "code": "M-20"
+        },
+        {
+          "id": "hongo-sanchome",
+          "nameEn": "Hongo-sanchome",
+          "nameJa": "本郷三丁目",
+          "nameZh": "本郷三丁目",
+          "code": "M-21"
+        },
+        {
+          "id": "korakuen",
+          "nameEn": "Korakuen",
+          "nameJa": "後楽園",
+          "nameZh": "後楽園",
+          "code": "M-22"
+        },
+        {
+          "id": "myogadani",
+          "nameEn": "Myogadani",
+          "nameJa": "茗荷谷",
+          "nameZh": "茗荷谷",
+          "code": "M-23"
+        },
+        {
+          "id": "shin-otsuka",
+          "nameEn": "Shin-otsuka",
+          "nameJa": "新大塚",
+          "nameZh": "新大塚",
+          "code": "M-24"
+        },
+        {
+          "id": "ikebukuro",
+          "nameEn": "Ikebukuro",
+          "nameJa": "池袋",
+          "nameZh": "池袋",
+          "code": "M-25"
+        }
+      ],
+      "branches": [
+        [
+          {
+            "id": "nakano-sakaue",
+            "nameEn": "Nakano-sakaue",
+            "nameJa": "中野坂上",
+            "nameZh": "中野坂上",
+            "code": "M-06"
+          },
+          {
+            "id": "nakano-shimbashi",
+            "nameEn": "Nakano-shimbashi",
+            "nameJa": "中野新橋",
+            "nameZh": "中野新橋",
+            "code": "Mb-05"
+          },
+          {
+            "id": "nakano-fujimicho",
+            "nameEn": "Nakano-fujimicho",
+            "nameJa": "中野富士見町",
+            "nameZh": "中野富士見町",
+            "code": "Mb-04"
+          },
+          {
+            "id": "honancho",
+            "nameEn": "Honancho",
+            "nameJa": "方南町",
+            "nameZh": "方南町",
+            "code": "Mb-03"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "hibiya",
+      "code": "H",
+      "nameEn": "Hibiya Line",
+      "nameJa": "日比谷線",
+      "nameZh": "日比谷线",
+      "color": "#b5b5ac",
+      "stations": [
+        {
+          "id": "naka-meguro",
+          "nameEn": "Naka-meguro",
+          "nameJa": "中目黒",
+          "nameZh": "中目黒",
+          "code": "H-01"
+        },
+        {
+          "id": "ebisu",
+          "nameEn": "Ebisu",
+          "nameJa": "恵比寿",
+          "nameZh": "恵比寿",
+          "code": "H-02"
+        },
+        {
+          "id": "hiro-o",
+          "nameEn": "Hiro-o",
+          "nameJa": "広尾",
+          "nameZh": "広尾",
+          "code": "H-03"
+        },
+        {
+          "id": "roppongi",
+          "nameEn": "Roppongi",
+          "nameJa": "六本木",
+          "nameZh": "六本木",
+          "code": "H-04"
+        },
+        {
+          "id": "kamiyacho",
+          "nameEn": "Kamiyacho",
+          "nameJa": "神谷町",
+          "nameZh": "神谷町",
+          "code": "H-05"
+        },
+        {
+          "id": "toranomon-hills",
+          "nameEn": "Toranomon Hills",
+          "nameJa": "虎ノ門ヒルズ",
+          "nameZh": "虎ノ門ヒルズ",
+          "code": "H-06"
+        },
+        {
+          "id": "kasumigaseki",
+          "nameEn": "Kasumigaseki",
+          "nameJa": "霞ケ関",
+          "nameZh": "霞关",
+          "code": "H-07"
+        },
+        {
+          "id": "hibiya",
+          "nameEn": "Hibiya",
+          "nameJa": "日比谷",
+          "nameZh": "日比谷",
+          "code": "H-08"
+        },
+        {
+          "id": "ginza",
+          "nameEn": "Ginza",
+          "nameJa": "銀座",
+          "nameZh": "银座",
+          "code": "H-09"
+        },
+        {
+          "id": "higashi-ginza",
+          "nameEn": "Higashi-ginza",
+          "nameJa": "東銀座",
+          "nameZh": "東銀座",
+          "code": "H-10"
+        },
+        {
+          "id": "tsukiji",
+          "nameEn": "Tsukiji",
+          "nameJa": "築地",
+          "nameZh": "築地",
+          "code": "H-11"
+        },
+        {
+          "id": "hatchobori",
+          "nameEn": "Hatchobori",
+          "nameJa": "八丁堀",
+          "nameZh": "八丁堀",
+          "code": "H-12"
+        },
+        {
+          "id": "kayabacho",
+          "nameEn": "Kayabacho",
+          "nameJa": "茅場町",
+          "nameZh": "茅場町",
+          "code": "H-13"
+        },
+        {
+          "id": "ningyocho",
+          "nameEn": "Ningyocho",
+          "nameJa": "人形町",
+          "nameZh": "人形町",
+          "code": "H-14"
+        },
+        {
+          "id": "kodemmacho",
+          "nameEn": "Kodemmacho",
+          "nameJa": "小伝馬町",
+          "nameZh": "小伝馬町",
+          "code": "H-15"
+        },
+        {
+          "id": "akihabara",
+          "nameEn": "Akihabara",
+          "nameJa": "秋葉原",
+          "nameZh": "秋叶原",
+          "code": "H-16"
+        },
+        {
+          "id": "naka-okachimachi",
+          "nameEn": "Naka-okachimachi",
+          "nameJa": "仲御徒町",
+          "nameZh": "仲御徒町",
+          "code": "H-17"
+        },
+        {
+          "id": "ueno",
+          "nameEn": "Ueno",
+          "nameJa": "上野",
+          "nameZh": "上野",
+          "code": "H-18"
+        },
+        {
+          "id": "iriya",
+          "nameEn": "Iriya",
+          "nameJa": "入谷",
+          "nameZh": "入谷",
+          "code": "H-19"
+        },
+        {
+          "id": "minowa",
+          "nameEn": "Minowa",
+          "nameJa": "三ノ輪",
+          "nameZh": "三ノ輪",
+          "code": "H-20"
+        },
+        {
+          "id": "minami-senju",
+          "nameEn": "Minami-senju",
+          "nameJa": "南千住",
+          "nameZh": "南千住",
+          "code": "H-21"
+        },
+        {
+          "id": "kita-senju",
+          "nameEn": "Kita-senju",
+          "nameJa": "北千住",
+          "nameZh": "北千住",
+          "code": "H-22"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "tozai",
+      "code": "T",
+      "nameEn": "Tozai Line",
+      "nameJa": "東西線",
+      "nameZh": "东西线",
+      "color": "#00a7db",
+      "stations": [
+        {
+          "id": "nakano",
+          "nameEn": "Nakano",
+          "nameJa": "中野",
+          "nameZh": "中野",
+          "code": "T-01"
+        },
+        {
+          "id": "ochiai",
+          "nameEn": "Ochiai",
+          "nameJa": "落合",
+          "nameZh": "落合",
+          "code": "T-02"
+        },
+        {
+          "id": "takadanobaba",
+          "nameEn": "Takadanobaba",
+          "nameJa": "高田馬場",
+          "nameZh": "高田馬場",
+          "code": "T-03"
+        },
+        {
+          "id": "waseda",
+          "nameEn": "Waseda",
+          "nameJa": "早稲田",
+          "nameZh": "早稲田",
+          "code": "T-04"
+        },
+        {
+          "id": "kagurazaka",
+          "nameEn": "Kagurazaka",
+          "nameJa": "神楽坂",
+          "nameZh": "神楽坂",
+          "code": "T-05"
+        },
+        {
+          "id": "iidabashi",
+          "nameEn": "Iidabashi",
+          "nameJa": "飯田橋",
+          "nameZh": "飯田橋",
+          "code": "T-06"
+        },
+        {
+          "id": "kudanshita",
+          "nameEn": "Kudanshita",
+          "nameJa": "九段下",
+          "nameZh": "九段下",
+          "code": "T-07"
+        },
+        {
+          "id": "takebashi",
+          "nameEn": "Takebashi",
+          "nameJa": "竹橋",
+          "nameZh": "竹橋",
+          "code": "T-08"
+        },
+        {
+          "id": "otemachi",
+          "nameEn": "Otemachi",
+          "nameJa": "大手町",
+          "nameZh": "大手町",
+          "code": "T-09"
+        },
+        {
+          "id": "nihombashi",
+          "nameEn": "Nihombashi",
+          "nameJa": "日本橋",
+          "nameZh": "日本桥",
+          "code": "T-10"
+        },
+        {
+          "id": "kayabacho",
+          "nameEn": "Kayabacho",
+          "nameJa": "茅場町",
+          "nameZh": "茅場町",
+          "code": "T-11"
+        },
+        {
+          "id": "monzen-nakacho",
+          "nameEn": "Monzen-nakacho",
+          "nameJa": "門前仲町",
+          "nameZh": "門前仲町",
+          "code": "T-12"
+        },
+        {
+          "id": "kiba",
+          "nameEn": "Kiba",
+          "nameJa": "木場",
+          "nameZh": "木場",
+          "code": "T-13"
+        },
+        {
+          "id": "toyocho",
+          "nameEn": "Toyocho",
+          "nameJa": "東陽町",
+          "nameZh": "東陽町",
+          "code": "T-14"
+        },
+        {
+          "id": "minami-sunamachi",
+          "nameEn": "Minami-sunamachi",
+          "nameJa": "南砂町",
+          "nameZh": "南砂町",
+          "code": "T-15"
+        },
+        {
+          "id": "nishi-kasai",
+          "nameEn": "Nishi-kasai",
+          "nameJa": "西葛西",
+          "nameZh": "西葛西",
+          "code": "T-16"
+        },
+        {
+          "id": "kasai",
+          "nameEn": "Kasai",
+          "nameJa": "葛西",
+          "nameZh": "葛西",
+          "code": "T-17"
+        },
+        {
+          "id": "urayasu",
+          "nameEn": "Urayasu",
+          "nameJa": "浦安",
+          "nameZh": "浦安",
+          "code": "T-18"
+        },
+        {
+          "id": "minami-gyotoku",
+          "nameEn": "Minami-gyotoku",
+          "nameJa": "南行徳",
+          "nameZh": "南行徳",
+          "code": "T-19"
+        },
+        {
+          "id": "gyotoku",
+          "nameEn": "Gyotoku",
+          "nameJa": "行徳",
+          "nameZh": "行徳",
+          "code": "T-20"
+        },
+        {
+          "id": "myoden",
+          "nameEn": "Myoden",
+          "nameJa": "妙典",
+          "nameZh": "妙典",
+          "code": "T-21"
+        },
+        {
+          "id": "baraki-nakayama",
+          "nameEn": "Baraki-nakayama",
+          "nameJa": "原木中山",
+          "nameZh": "原木中山",
+          "code": "T-22"
+        },
+        {
+          "id": "nishi-funabashi",
+          "nameEn": "Nishi-funabashi",
+          "nameJa": "西船橋",
+          "nameZh": "西船橋",
+          "code": "T-23"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "chiyoda",
+      "code": "C",
+      "nameEn": "Chiyoda Line",
+      "nameJa": "千代田線",
+      "nameZh": "千代田线",
+      "color": "#009944",
+      "stations": [
+        {
+          "id": "yoyogi-uehara",
+          "nameEn": "Yoyogi-uehara",
+          "nameJa": "代々木上原",
+          "nameZh": "代々木上原",
+          "code": "C-01"
+        },
+        {
+          "id": "yoyogi-koen",
+          "nameEn": "Yoyogi-koen",
+          "nameJa": "代々木公園",
+          "nameZh": "代々木公園",
+          "code": "C-02"
+        },
+        {
+          "id": "meiji-jingumae",
+          "nameEn": "Meiji-jingumae",
+          "nameJa": "明治神宮前",
+          "nameZh": "明治神宫前",
+          "code": "C-03"
+        },
+        {
+          "id": "omotesando",
+          "nameEn": "Omotesando",
+          "nameJa": "表参道",
+          "nameZh": "表参道",
+          "code": "C-04"
+        },
+        {
+          "id": "nogizaka",
+          "nameEn": "Nogizaka",
+          "nameJa": "乃木坂",
+          "nameZh": "乃木坂",
+          "code": "C-05"
+        },
+        {
+          "id": "akasaka",
+          "nameEn": "Akasaka",
+          "nameJa": "赤坂",
+          "nameZh": "赤坂",
+          "code": "C-06"
+        },
+        {
+          "id": "kokkai-gijidomae",
+          "nameEn": "Kokkai-gijidomae",
+          "nameJa": "国会議事堂前",
+          "nameZh": "国会議事堂前",
+          "code": "C-07"
+        },
+        {
+          "id": "kasumigaseki",
+          "nameEn": "Kasumigaseki",
+          "nameJa": "霞ケ関",
+          "nameZh": "霞关",
+          "code": "C-08"
+        },
+        {
+          "id": "hibiya",
+          "nameEn": "Hibiya",
+          "nameJa": "日比谷",
+          "nameZh": "日比谷",
+          "code": "C-09"
+        },
+        {
+          "id": "nijubashimae",
+          "nameEn": "Nijubashimae",
+          "nameJa": "二重橋前",
+          "nameZh": "二重橋前",
+          "code": "C-10"
+        },
+        {
+          "id": "otemachi",
+          "nameEn": "Otemachi",
+          "nameJa": "大手町",
+          "nameZh": "大手町",
+          "code": "C-11"
+        },
+        {
+          "id": "shin-ochanomizu",
+          "nameEn": "Shin-ochanomizu",
+          "nameJa": "新御茶ノ水",
+          "nameZh": "新御茶ノ水",
+          "code": "C-12"
+        },
+        {
+          "id": "yushima",
+          "nameEn": "Yushima",
+          "nameJa": "湯島",
+          "nameZh": "湯島",
+          "code": "C-13"
+        },
+        {
+          "id": "nezu",
+          "nameEn": "Nezu",
+          "nameJa": "根津",
+          "nameZh": "根津",
+          "code": "C-14"
+        },
+        {
+          "id": "sendagi",
+          "nameEn": "Sendagi",
+          "nameJa": "千駄木",
+          "nameZh": "千駄木",
+          "code": "C-15"
+        },
+        {
+          "id": "nishi-nippori",
+          "nameEn": "Nishi-nippori",
+          "nameJa": "西日暮里",
+          "nameZh": "西日暮里",
+          "code": "C-16"
+        },
+        {
+          "id": "machiya",
+          "nameEn": "Machiya",
+          "nameJa": "町屋",
+          "nameZh": "町屋",
+          "code": "C-17"
+        },
+        {
+          "id": "kita-senju",
+          "nameEn": "Kita-senju",
+          "nameJa": "北千住",
+          "nameZh": "北千住",
+          "code": "C-18"
+        },
+        {
+          "id": "ayase",
+          "nameEn": "Ayase",
+          "nameJa": "綾瀬",
+          "nameZh": "綾瀬",
+          "code": "C-19"
+        },
+        {
+          "id": "kita-ayase",
+          "nameEn": "Kita-ayase",
+          "nameJa": "北綾瀬",
+          "nameZh": "北绫濑",
+          "code": "C-20"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "yurakucho",
+      "code": "Y",
+      "nameEn": "Yurakucho Line",
+      "nameJa": "有楽町線",
+      "nameZh": "有乐町线",
+      "color": "#c1a470",
+      "stations": [
+        {
+          "id": "wakoshi",
+          "nameEn": "Wakoshi",
+          "nameJa": "和光市",
+          "nameZh": "和光市",
+          "code": "Y-01"
+        },
+        {
+          "id": "chikatetsu-narimasu",
+          "nameEn": "Chikatetsu-narimasu",
+          "nameJa": "地下鉄成増",
+          "nameZh": "地下鉄成増",
+          "code": "Y-02"
+        },
+        {
+          "id": "chikatetsu-akatsuka",
+          "nameEn": "Chikatetsu-akatsuka",
+          "nameJa": "地下鉄赤塚",
+          "nameZh": "地下鉄赤塚",
+          "code": "Y-03"
+        },
+        {
+          "id": "heiwadai",
+          "nameEn": "Heiwadai",
+          "nameJa": "平和台",
+          "nameZh": "平和台",
+          "code": "Y-04"
+        },
+        {
+          "id": "hikawadai",
+          "nameEn": "Hikawadai",
+          "nameJa": "氷川台",
+          "nameZh": "氷川台",
+          "code": "Y-05"
+        },
+        {
+          "id": "kotake-mukaihara",
+          "nameEn": "Kotake-mukaihara",
+          "nameJa": "小竹向原",
+          "nameZh": "小竹向原",
+          "code": "Y-06"
+        },
+        {
+          "id": "senkawa",
+          "nameEn": "Senkawa",
+          "nameJa": "千川",
+          "nameZh": "千川",
+          "code": "Y-07"
+        },
+        {
+          "id": "kanamecho",
+          "nameEn": "Kanamecho",
+          "nameJa": "要町",
+          "nameZh": "要町",
+          "code": "Y-08"
+        },
+        {
+          "id": "ikebukuro",
+          "nameEn": "Ikebukuro",
+          "nameJa": "池袋",
+          "nameZh": "池袋",
+          "code": "Y-09"
+        },
+        {
+          "id": "higashi-ikebukuro",
+          "nameEn": "Higashi-ikebukuro",
+          "nameJa": "東池袋",
+          "nameZh": "東池袋",
+          "code": "Y-10"
+        },
+        {
+          "id": "gokokuji",
+          "nameEn": "Gokokuji",
+          "nameJa": "護国寺",
+          "nameZh": "護国寺",
+          "code": "Y-11"
+        },
+        {
+          "id": "edogawabashi",
+          "nameEn": "Edogawabashi",
+          "nameJa": "江戸川橋",
+          "nameZh": "江戸川橋",
+          "code": "Y-12"
+        },
+        {
+          "id": "iidabashi",
+          "nameEn": "Iidabashi",
+          "nameJa": "飯田橋",
+          "nameZh": "飯田橋",
+          "code": "Y-13"
+        },
+        {
+          "id": "ichigaya",
+          "nameEn": "Ichigaya",
+          "nameJa": "市ケ谷",
+          "nameZh": "市ケ谷",
+          "code": "Y-14"
+        },
+        {
+          "id": "kojimachi",
+          "nameEn": "Kojimachi",
+          "nameJa": "麹町",
+          "nameZh": "麹町",
+          "code": "Y-15"
+        },
+        {
+          "id": "nagatacho",
+          "nameEn": "Nagatacho",
+          "nameJa": "永田町",
+          "nameZh": "永田町",
+          "code": "Y-16"
+        },
+        {
+          "id": "sakuradamon",
+          "nameEn": "Sakuradamon",
+          "nameJa": "桜田門",
+          "nameZh": "桜田門",
+          "code": "Y-17"
+        },
+        {
+          "id": "yurakucho",
+          "nameEn": "Yurakucho",
+          "nameJa": "有楽町",
+          "nameZh": "有乐町",
+          "code": "Y-18"
+        },
+        {
+          "id": "ginza-itchome",
+          "nameEn": "Ginza-itchome",
+          "nameJa": "銀座一丁目",
+          "nameZh": "银座一丁目",
+          "code": "Y-19"
+        },
+        {
+          "id": "shintomicho",
+          "nameEn": "Shintomicho",
+          "nameJa": "新富町",
+          "nameZh": "新富町",
+          "code": "Y-20"
+        },
+        {
+          "id": "tsukishima",
+          "nameEn": "Tsukishima",
+          "nameJa": "月島",
+          "nameZh": "月島",
+          "code": "Y-21"
+        },
+        {
+          "id": "toyosu",
+          "nameEn": "Toyosu",
+          "nameJa": "豊洲",
+          "nameZh": "豊洲",
+          "code": "Y-22"
+        },
+        {
+          "id": "tatsumi",
+          "nameEn": "Tatsumi",
+          "nameJa": "辰巳",
+          "nameZh": "辰巳",
+          "code": "Y-23"
+        },
+        {
+          "id": "shin-kiba",
+          "nameEn": "Shin-kiba",
+          "nameJa": "新木場",
+          "nameZh": "新木場",
+          "code": "Y-24"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "hanzomon",
+      "code": "Z",
+      "nameEn": "Hanzomon Line",
+      "nameJa": "半蔵門線",
+      "nameZh": "半藏门线",
+      "color": "#9b7cb6",
+      "stations": [
+        {
+          "id": "shibuya",
+          "nameEn": "Shibuya",
+          "nameJa": "渋谷",
+          "nameZh": "涩谷",
+          "code": "Z-01"
+        },
+        {
+          "id": "omotesando",
+          "nameEn": "Omotesando",
+          "nameJa": "表参道",
+          "nameZh": "表参道",
+          "code": "Z-02"
+        },
+        {
+          "id": "aoyama-itchome",
+          "nameEn": "Aoyama-itchome",
+          "nameJa": "青山一丁目",
+          "nameZh": "青山一丁目",
+          "code": "Z-03"
+        },
+        {
+          "id": "nagatacho",
+          "nameEn": "Nagatacho",
+          "nameJa": "永田町",
+          "nameZh": "永田町",
+          "code": "Z-04"
+        },
+        {
+          "id": "hanzomon",
+          "nameEn": "Hanzomon",
+          "nameJa": "半蔵門",
+          "nameZh": "半蔵門",
+          "code": "Z-05"
+        },
+        {
+          "id": "kudanshita",
+          "nameEn": "Kudanshita",
+          "nameJa": "九段下",
+          "nameZh": "九段下",
+          "code": "Z-06"
+        },
+        {
+          "id": "jimbocho",
+          "nameEn": "Jimbocho",
+          "nameJa": "神保町",
+          "nameZh": "神保町",
+          "code": "Z-07"
+        },
+        {
+          "id": "otemachi",
+          "nameEn": "Otemachi",
+          "nameJa": "大手町",
+          "nameZh": "大手町",
+          "code": "Z-08"
+        },
+        {
+          "id": "mitsukoshimae",
+          "nameEn": "Mitsukoshimae",
+          "nameJa": "三越前",
+          "nameZh": "三越前",
+          "code": "Z-09"
+        },
+        {
+          "id": "suitengumae",
+          "nameEn": "Suitengumae",
+          "nameJa": "水天宮前",
+          "nameZh": "水天宮前",
+          "code": "Z-10"
+        },
+        {
+          "id": "kiyosumi-shirakawa",
+          "nameEn": "Kiyosumi-shirakawa",
+          "nameJa": "清澄白河",
+          "nameZh": "清澄白河",
+          "code": "Z-11"
+        },
+        {
+          "id": "sumiyoshi",
+          "nameEn": "Sumiyoshi",
+          "nameJa": "住吉",
+          "nameZh": "住吉",
+          "code": "Z-12"
+        },
+        {
+          "id": "kinshicho",
+          "nameEn": "Kinshicho",
+          "nameJa": "錦糸町",
+          "nameZh": "錦糸町",
+          "code": "Z-13"
+        },
+        {
+          "id": "oshiage",
+          "nameEn": "Oshiage",
+          "nameJa": "押上",
+          "nameZh": "押上",
+          "code": "Z-14"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "namboku",
+      "code": "N",
+      "nameEn": "Namboku Line",
+      "nameJa": "南北線",
+      "nameZh": "南北线",
+      "color": "#00ada9",
+      "stations": [
+        {
+          "id": "meguro",
+          "nameEn": "Meguro",
+          "nameJa": "目黒",
+          "nameZh": "目黒",
+          "code": "N-01"
+        },
+        {
+          "id": "shirokanedai",
+          "nameEn": "Shirokanedai",
+          "nameJa": "白金台",
+          "nameZh": "白金台",
+          "code": "N-02"
+        },
+        {
+          "id": "shirokane-takanawa",
+          "nameEn": "Shirokane-takanawa",
+          "nameJa": "白金高輪",
+          "nameZh": "白金高輪",
+          "code": "N-03"
+        },
+        {
+          "id": "azabu-juban",
+          "nameEn": "Azabu-juban",
+          "nameJa": "麻布十番",
+          "nameZh": "麻布十番",
+          "code": "N-04"
+        },
+        {
+          "id": "roppongi-itchome",
+          "nameEn": "Roppongi-itchome",
+          "nameJa": "六本木一丁目",
+          "nameZh": "六本木一丁目",
+          "code": "N-05"
+        },
+        {
+          "id": "tameike-sanno",
+          "nameEn": "Tameike-sanno",
+          "nameJa": "溜池山王",
+          "nameZh": "溜池山王",
+          "code": "N-06"
+        },
+        {
+          "id": "nagatacho",
+          "nameEn": "Nagatacho",
+          "nameJa": "永田町",
+          "nameZh": "永田町",
+          "code": "N-07"
+        },
+        {
+          "id": "yotsuya",
+          "nameEn": "Yotsuya",
+          "nameJa": "四ツ谷",
+          "nameZh": "四谷",
+          "code": "N-08"
+        },
+        {
+          "id": "ichigaya",
+          "nameEn": "Ichigaya",
+          "nameJa": "市ケ谷",
+          "nameZh": "市ケ谷",
+          "code": "N-09"
+        },
+        {
+          "id": "iidabashi",
+          "nameEn": "Iidabashi",
+          "nameJa": "飯田橋",
+          "nameZh": "飯田橋",
+          "code": "N-10"
+        },
+        {
+          "id": "korakuen",
+          "nameEn": "Korakuen",
+          "nameJa": "後楽園",
+          "nameZh": "後楽園",
+          "code": "N-11"
+        },
+        {
+          "id": "todaimae",
+          "nameEn": "Todaimae",
+          "nameJa": "東大前",
+          "nameZh": "東大前",
+          "code": "N-12"
+        },
+        {
+          "id": "hon-komagome",
+          "nameEn": "Hon-komagome",
+          "nameJa": "本駒込",
+          "nameZh": "本駒込",
+          "code": "N-13"
+        },
+        {
+          "id": "komagome",
+          "nameEn": "Komagome",
+          "nameJa": "駒込",
+          "nameZh": "駒込",
+          "code": "N-14"
+        },
+        {
+          "id": "nishigahara",
+          "nameEn": "Nishigahara",
+          "nameJa": "西ケ原",
+          "nameZh": "西ケ原",
+          "code": "N-15"
+        },
+        {
+          "id": "oji",
+          "nameEn": "Oji",
+          "nameJa": "王子",
+          "nameZh": "王子",
+          "code": "N-16"
+        },
+        {
+          "id": "oji-kamiya",
+          "nameEn": "Oji-kamiya",
+          "nameJa": "王子神谷",
+          "nameZh": "王子神谷",
+          "code": "N-17"
+        },
+        {
+          "id": "shimo",
+          "nameEn": "Shimo",
+          "nameJa": "志茂",
+          "nameZh": "志茂",
+          "code": "N-18"
+        },
+        {
+          "id": "akabane-iwabuchi",
+          "nameEn": "Akabane-iwabuchi",
+          "nameJa": "赤羽岩淵",
+          "nameZh": "赤羽岩淵",
+          "code": "N-19"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "fukutoshin",
+      "code": "F",
+      "nameEn": "Fukutoshin Line",
+      "nameJa": "副都心線",
+      "nameZh": "副都心线",
+      "color": "#9c5e31",
+      "stations": [
+        {
+          "id": "wakoshi",
+          "nameEn": "Wakoshi",
+          "nameJa": "和光市",
+          "nameZh": "和光市",
+          "code": "F-01"
+        },
+        {
+          "id": "chikatetsu-narimasu",
+          "nameEn": "Chikatetsu-narimasu",
+          "nameJa": "地下鉄成増",
+          "nameZh": "地下鉄成増",
+          "code": "F-02"
+        },
+        {
+          "id": "chikatetsu-akatsuka",
+          "nameEn": "Chikatetsu-akatsuka",
+          "nameJa": "地下鉄赤塚",
+          "nameZh": "地下鉄赤塚",
+          "code": "F-03"
+        },
+        {
+          "id": "heiwadai",
+          "nameEn": "Heiwadai",
+          "nameJa": "平和台",
+          "nameZh": "平和台",
+          "code": "F-04"
+        },
+        {
+          "id": "hikawadai",
+          "nameEn": "Hikawadai",
+          "nameJa": "氷川台",
+          "nameZh": "氷川台",
+          "code": "F-05"
+        },
+        {
+          "id": "kotake-mukaihara",
+          "nameEn": "Kotake-mukaihara",
+          "nameJa": "小竹向原",
+          "nameZh": "小竹向原",
+          "code": "F-06"
+        },
+        {
+          "id": "senkawa",
+          "nameEn": "Senkawa",
+          "nameJa": "千川",
+          "nameZh": "千川",
+          "code": "F-07"
+        },
+        {
+          "id": "kanamecho",
+          "nameEn": "Kanamecho",
+          "nameJa": "要町",
+          "nameZh": "要町",
+          "code": "F-08"
+        },
+        {
+          "id": "ikebukuro",
+          "nameEn": "Ikebukuro",
+          "nameJa": "池袋",
+          "nameZh": "池袋",
+          "code": "F-09"
+        },
+        {
+          "id": "zoshigaya",
+          "nameEn": "Zoshigaya",
+          "nameJa": "雑司が谷",
+          "nameZh": "雑司が谷",
+          "code": "F-10"
+        },
+        {
+          "id": "nishi-waseda",
+          "nameEn": "Nishi-waseda",
+          "nameJa": "西早稲田",
+          "nameZh": "西早稲田",
+          "code": "F-11"
+        },
+        {
+          "id": "higashi-shinjuku",
+          "nameEn": "Higashi-shinjuku",
+          "nameJa": "東新宿",
+          "nameZh": "東新宿",
+          "code": "F-12"
+        },
+        {
+          "id": "shinjuku-sanchome",
+          "nameEn": "Shinjuku-sanchome",
+          "nameJa": "新宿三丁目",
+          "nameZh": "新宿三丁目",
+          "code": "F-13"
+        },
+        {
+          "id": "kita-sando",
+          "nameEn": "Kita-sando",
+          "nameJa": "北参道",
+          "nameZh": "北参道",
+          "code": "F-14"
+        },
+        {
+          "id": "meiji-jingumae",
+          "nameEn": "Meiji-jingumae",
+          "nameJa": "明治神宮前",
+          "nameZh": "明治神宫前",
+          "code": "F-15"
+        },
+        {
+          "id": "shibuya",
+          "nameEn": "Shibuya",
+          "nameJa": "渋谷",
+          "nameZh": "涩谷",
+          "code": "F-16"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "toei-asakusa",
+      "code": "A",
+      "nameEn": "Toei Asakusa Line",
+      "nameJa": "都営浅草線",
+      "nameZh": "都营浅草线",
+      "color": "#e85298",
+      "stations": [
+        {
+          "id": "nishi-magome",
+          "nameEn": "Nishi-magome",
+          "nameJa": "西馬込",
+          "nameZh": "西馬込",
+          "code": "A-01"
+        },
+        {
+          "id": "magome",
+          "nameEn": "Magome",
+          "nameJa": "馬込",
+          "nameZh": "馬込",
+          "code": "A-02"
+        },
+        {
+          "id": "nakanobu",
+          "nameEn": "Nakanobu",
+          "nameJa": "中延",
+          "nameZh": "中延",
+          "code": "A-03"
+        },
+        {
+          "id": "togoshi",
+          "nameEn": "Togoshi",
+          "nameJa": "戸越",
+          "nameZh": "戸越",
+          "code": "A-04"
+        },
+        {
+          "id": "gotanda",
+          "nameEn": "Gotanda",
+          "nameJa": "五反田",
+          "nameZh": "五反田",
+          "code": "A-05"
+        },
+        {
+          "id": "takanawadai",
+          "nameEn": "Takanawadai",
+          "nameJa": "高輪台",
+          "nameZh": "高輪台",
+          "code": "A-06"
+        },
+        {
+          "id": "sengakuji",
+          "nameEn": "Sengakuji",
+          "nameJa": "泉岳寺",
+          "nameZh": "泉岳寺",
+          "code": "A-07"
+        },
+        {
+          "id": "mita",
+          "nameEn": "Mita",
+          "nameJa": "三田",
+          "nameZh": "三田",
+          "code": "A-08"
+        },
+        {
+          "id": "daimon",
+          "nameEn": "Daimon",
+          "nameJa": "大門",
+          "nameZh": "大門",
+          "code": "A-09"
+        },
+        {
+          "id": "shimbashi",
+          "nameEn": "Shimbashi",
+          "nameJa": "新橋",
+          "nameZh": "新橋",
+          "code": "A-10"
+        },
+        {
+          "id": "higashi-ginza",
+          "nameEn": "Higashi-ginza",
+          "nameJa": "東銀座",
+          "nameZh": "東銀座",
+          "code": "A-11"
+        },
+        {
+          "id": "takaracho",
+          "nameEn": "Takaracho",
+          "nameJa": "宝町",
+          "nameZh": "宝町",
+          "code": "A-12"
+        },
+        {
+          "id": "nihombashi",
+          "nameEn": "Nihombashi",
+          "nameJa": "日本橋",
+          "nameZh": "日本桥",
+          "code": "A-13"
+        },
+        {
+          "id": "ningyocho",
+          "nameEn": "Ningyocho",
+          "nameJa": "人形町",
+          "nameZh": "人形町",
+          "code": "A-14"
+        },
+        {
+          "id": "higashi-nihombashi",
+          "nameEn": "Higashi-nihombashi",
+          "nameJa": "東日本橋",
+          "nameZh": "東日本橋",
+          "code": "A-15"
+        },
+        {
+          "id": "asakusabashi",
+          "nameEn": "Asakusabashi",
+          "nameJa": "浅草橋",
+          "nameZh": "浅草橋",
+          "code": "A-16"
+        },
+        {
+          "id": "kuramae",
+          "nameEn": "Kuramae",
+          "nameJa": "蔵前",
+          "nameZh": "蔵前",
+          "code": "A-17"
+        },
+        {
+          "id": "asakusa",
+          "nameEn": "Asakusa",
+          "nameJa": "浅草",
+          "nameZh": "浅草",
+          "code": "A-18"
+        },
+        {
+          "id": "honjo-azumabashi",
+          "nameEn": "Honjo-azumabashi",
+          "nameJa": "本所吾妻橋",
+          "nameZh": "本所吾妻橋",
+          "code": "A-19"
+        },
+        {
+          "id": "oshiage",
+          "nameEn": "Oshiage",
+          "nameJa": "押上",
+          "nameZh": "押上",
+          "code": "A-20"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "toei-mita",
+      "code": "I",
+      "nameEn": "Toei Mita Line",
+      "nameJa": "都営三田線",
+      "nameZh": "都营三田线",
+      "color": "#0079c2",
+      "stations": [
+        {
+          "id": "meguro",
+          "nameEn": "Meguro",
+          "nameJa": "目黒",
+          "nameZh": "目黒",
+          "code": "I-01"
+        },
+        {
+          "id": "shirokanedai",
+          "nameEn": "Shirokanedai",
+          "nameJa": "白金台",
+          "nameZh": "白金台",
+          "code": "I-02"
+        },
+        {
+          "id": "shirokane-takanawa",
+          "nameEn": "Shirokane-takanawa",
+          "nameJa": "白金高輪",
+          "nameZh": "白金高輪",
+          "code": "I-03"
+        },
+        {
+          "id": "mita",
+          "nameEn": "Mita",
+          "nameJa": "三田",
+          "nameZh": "三田",
+          "code": "I-04"
+        },
+        {
+          "id": "shibakoen",
+          "nameEn": "Shibakoen",
+          "nameJa": "芝公園",
+          "nameZh": "芝公園",
+          "code": "I-05"
+        },
+        {
+          "id": "onarimon",
+          "nameEn": "Onarimon",
+          "nameJa": "御成門",
+          "nameZh": "御成門",
+          "code": "I-06"
+        },
+        {
+          "id": "uchisaiwaicho",
+          "nameEn": "Uchisaiwaicho",
+          "nameJa": "内幸町",
+          "nameZh": "内幸町",
+          "code": "I-07"
+        },
+        {
+          "id": "hibiya",
+          "nameEn": "Hibiya",
+          "nameJa": "日比谷",
+          "nameZh": "日比谷",
+          "code": "I-08"
+        },
+        {
+          "id": "otemachi",
+          "nameEn": "Otemachi",
+          "nameJa": "大手町",
+          "nameZh": "大手町",
+          "code": "I-09"
+        },
+        {
+          "id": "jimbocho",
+          "nameEn": "Jimbocho",
+          "nameJa": "神保町",
+          "nameZh": "神保町",
+          "code": "I-10"
+        },
+        {
+          "id": "suidobashi",
+          "nameEn": "Suidobashi",
+          "nameJa": "水道橋",
+          "nameZh": "水道橋",
+          "code": "I-11"
+        },
+        {
+          "id": "kasuga",
+          "nameEn": "Kasuga",
+          "nameJa": "春日",
+          "nameZh": "春日",
+          "code": "I-12"
+        },
+        {
+          "id": "hakusan",
+          "nameEn": "Hakusan",
+          "nameJa": "白山",
+          "nameZh": "白山",
+          "code": "I-13"
+        },
+        {
+          "id": "sengoku",
+          "nameEn": "Sengoku",
+          "nameJa": "千石",
+          "nameZh": "千石",
+          "code": "I-14"
+        },
+        {
+          "id": "sugamo",
+          "nameEn": "Sugamo",
+          "nameJa": "巣鴨",
+          "nameZh": "巣鴨",
+          "code": "I-15"
+        },
+        {
+          "id": "nishi-sugamo",
+          "nameEn": "Nishi-sugamo",
+          "nameJa": "西巣鴨",
+          "nameZh": "西巣鴨",
+          "code": "I-16"
+        },
+        {
+          "id": "shin-itabashi",
+          "nameEn": "Shin-itabashi",
+          "nameJa": "新板橋",
+          "nameZh": "新板橋",
+          "code": "I-17"
+        },
+        {
+          "id": "itabashikuyakushomae",
+          "nameEn": "Itabashikuyakushomae",
+          "nameJa": "板橋区役所前",
+          "nameZh": "板橋区役所前",
+          "code": "I-18"
+        },
+        {
+          "id": "itabashihoncho",
+          "nameEn": "Itabashihoncho",
+          "nameJa": "板橋本町",
+          "nameZh": "板橋本町",
+          "code": "I-19"
+        },
+        {
+          "id": "motohasunuma",
+          "nameEn": "Motohasunuma",
+          "nameJa": "本蓮沼",
+          "nameZh": "本蓮沼",
+          "code": "I-20"
+        },
+        {
+          "id": "shimura-sakaue",
+          "nameEn": "Shimura-sakaue",
+          "nameJa": "志村坂上",
+          "nameZh": "志村坂上",
+          "code": "I-21"
+        },
+        {
+          "id": "shimura-sanchome",
+          "nameEn": "Shimura-sanchome",
+          "nameJa": "志村三丁目",
+          "nameZh": "志村三丁目",
+          "code": "I-22"
+        },
+        {
+          "id": "hasune",
+          "nameEn": "Hasune",
+          "nameJa": "蓮根",
+          "nameZh": "蓮根",
+          "code": "I-23"
+        },
+        {
+          "id": "nishidai",
+          "nameEn": "Nishidai",
+          "nameJa": "西台",
+          "nameZh": "西台",
+          "code": "I-24"
+        },
+        {
+          "id": "takashimadaira",
+          "nameEn": "Takashimadaira",
+          "nameJa": "高島平",
+          "nameZh": "高島平",
+          "code": "I-25"
+        },
+        {
+          "id": "shin-takashimadaira",
+          "nameEn": "Shin-takashimadaira",
+          "nameJa": "新高島平",
+          "nameZh": "新高島平",
+          "code": "I-26"
+        },
+        {
+          "id": "nishi-takashimadaira",
+          "nameEn": "Nishi-takashimadaira",
+          "nameJa": "西高島平",
+          "nameZh": "西高島平",
+          "code": "I-27"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "toei-shinjuku",
+      "code": "S",
+      "nameEn": "Toei Shinjuku Line",
+      "nameJa": "都営新宿線",
+      "nameZh": "都营新宿线",
+      "color": "#b0bf1a",
+      "stations": [
+        {
+          "id": "shinjuku",
+          "nameEn": "Shinjuku",
+          "nameJa": "新宿",
+          "nameZh": "新宿",
+          "code": "S-01"
+        },
+        {
+          "id": "shinjuku-sanchome",
+          "nameEn": "Shinjuku-sanchome",
+          "nameJa": "新宿三丁目",
+          "nameZh": "新宿三丁目",
+          "code": "S-02"
+        },
+        {
+          "id": "akebonobashi",
+          "nameEn": "Akebonobashi",
+          "nameJa": "曙橋",
+          "nameZh": "曙橋",
+          "code": "S-03"
+        },
+        {
+          "id": "ichigaya",
+          "nameEn": "Ichigaya",
+          "nameJa": "市ケ谷",
+          "nameZh": "市ケ谷",
+          "code": "S-04"
+        },
+        {
+          "id": "kudanshita",
+          "nameEn": "Kudanshita",
+          "nameJa": "九段下",
+          "nameZh": "九段下",
+          "code": "S-05"
+        },
+        {
+          "id": "jimbocho",
+          "nameEn": "Jimbocho",
+          "nameJa": "神保町",
+          "nameZh": "神保町",
+          "code": "S-06"
+        },
+        {
+          "id": "ogawamachi",
+          "nameEn": "Ogawamachi",
+          "nameJa": "小川町",
+          "nameZh": "小川町",
+          "code": "S-07"
+        },
+        {
+          "id": "iwamotocho",
+          "nameEn": "Iwamotocho",
+          "nameJa": "岩本町",
+          "nameZh": "岩本町",
+          "code": "S-08"
+        },
+        {
+          "id": "bakuro-yokoyama",
+          "nameEn": "Bakuro-yokoyama",
+          "nameJa": "馬喰横山",
+          "nameZh": "馬喰横山",
+          "code": "S-09"
+        },
+        {
+          "id": "hamacho",
+          "nameEn": "Hamacho",
+          "nameJa": "浜町",
+          "nameZh": "浜町",
+          "code": "S-10"
+        },
+        {
+          "id": "morishita",
+          "nameEn": "Morishita",
+          "nameJa": "森下",
+          "nameZh": "森下",
+          "code": "S-11"
+        },
+        {
+          "id": "kikukawa",
+          "nameEn": "Kikukawa",
+          "nameJa": "菊川",
+          "nameZh": "菊川",
+          "code": "S-12"
+        },
+        {
+          "id": "sumiyoshi",
+          "nameEn": "Sumiyoshi",
+          "nameJa": "住吉",
+          "nameZh": "住吉",
+          "code": "S-13"
+        },
+        {
+          "id": "nishi-ojima",
+          "nameEn": "Nishi-ojima",
+          "nameJa": "西大島",
+          "nameZh": "西大島",
+          "code": "S-14"
+        },
+        {
+          "id": "ojima",
+          "nameEn": "Ojima",
+          "nameJa": "大島",
+          "nameZh": "大島",
+          "code": "S-15"
+        },
+        {
+          "id": "higashi-ojima",
+          "nameEn": "Higashi-ojima",
+          "nameJa": "東大島",
+          "nameZh": "東大島",
+          "code": "S-16"
+        },
+        {
+          "id": "funabori",
+          "nameEn": "Funabori",
+          "nameJa": "船堀",
+          "nameZh": "船堀",
+          "code": "S-17"
+        },
+        {
+          "id": "ichinoe",
+          "nameEn": "Ichinoe",
+          "nameJa": "一之江",
+          "nameZh": "一之江",
+          "code": "S-18"
+        },
+        {
+          "id": "mizue",
+          "nameEn": "Mizue",
+          "nameJa": "瑞江",
+          "nameZh": "瑞江",
+          "code": "S-19"
+        },
+        {
+          "id": "shinozaki",
+          "nameEn": "Shinozaki",
+          "nameJa": "篠崎",
+          "nameZh": "篠崎",
+          "code": "S-20"
+        },
+        {
+          "id": "motoyawata",
+          "nameEn": "Motoyawata",
+          "nameJa": "本八幡",
+          "nameZh": "本八幡",
+          "code": "S-21"
+        }
+      ],
+      "branches": []
+    },
+    {
+      "id": "toei-oedo",
+      "code": "E",
+      "nameEn": "Toei Oedo Line",
+      "nameJa": "都営大江戸線",
+      "nameZh": "都营大江户线",
+      "color": "#b6007a",
+      "stations": [
+        {
+          "id": "shinjuku-nishiguchi",
+          "nameEn": "Shinjuku-nishiguchi",
+          "nameJa": "新宿西口",
+          "nameZh": "新宿西口",
+          "code": "E-01"
+        },
+        {
+          "id": "higashi-shinjuku",
+          "nameEn": "Higashi-shinjuku",
+          "nameJa": "東新宿",
+          "nameZh": "東新宿",
+          "code": "E-02"
+        },
+        {
+          "id": "wakamatsu-kawada",
+          "nameEn": "Wakamatsu-kawada",
+          "nameJa": "若松河田",
+          "nameZh": "若松河田",
+          "code": "E-03"
+        },
+        {
+          "id": "ushigome-yanagicho",
+          "nameEn": "Ushigome-yanagicho",
+          "nameJa": "牛込柳町",
+          "nameZh": "牛込柳町",
+          "code": "E-04"
+        },
+        {
+          "id": "ushigome-kagurazaka",
+          "nameEn": "Ushigome-kagurazaka",
+          "nameJa": "牛込神楽坂",
+          "nameZh": "牛込神楽坂",
+          "code": "E-05"
+        },
+        {
+          "id": "iidabashi",
+          "nameEn": "Iidabashi",
+          "nameJa": "飯田橋",
+          "nameZh": "飯田橋",
+          "code": "E-06"
+        },
+        {
+          "id": "kasuga",
+          "nameEn": "Kasuga",
+          "nameJa": "春日",
+          "nameZh": "春日",
+          "code": "E-07"
+        },
+        {
+          "id": "hongo-sanchome",
+          "nameEn": "Hongo-sanchome",
+          "nameJa": "本郷三丁目",
+          "nameZh": "本郷三丁目",
+          "code": "E-08"
+        },
+        {
+          "id": "ueno-okachimachi",
+          "nameEn": "Ueno-okachimachi",
+          "nameJa": "上野御徒町",
+          "nameZh": "上野御徒町",
+          "code": "E-09"
+        },
+        {
+          "id": "shin-okachimachi",
+          "nameEn": "Shin-okachimachi",
+          "nameJa": "新御徒町",
+          "nameZh": "新御徒町",
+          "code": "E-10"
+        },
+        {
+          "id": "kuramae",
+          "nameEn": "Kuramae",
+          "nameJa": "蔵前",
+          "nameZh": "蔵前",
+          "code": "E-11"
+        },
+        {
+          "id": "ryogoku",
+          "nameEn": "Ryogoku",
+          "nameJa": "両国",
+          "nameZh": "両国",
+          "code": "E-12"
+        },
+        {
+          "id": "morishita",
+          "nameEn": "Morishita",
+          "nameJa": "森下",
+          "nameZh": "森下",
+          "code": "E-13"
+        },
+        {
+          "id": "kiyosumi-shirakawa",
+          "nameEn": "Kiyosumi-shirakawa",
+          "nameJa": "清澄白河",
+          "nameZh": "清澄白河",
+          "code": "E-14"
+        },
+        {
+          "id": "monzen-nakacho",
+          "nameEn": "Monzen-nakacho",
+          "nameJa": "門前仲町",
+          "nameZh": "門前仲町",
+          "code": "E-15"
+        },
+        {
+          "id": "tsukishima",
+          "nameEn": "Tsukishima",
+          "nameJa": "月島",
+          "nameZh": "月島",
+          "code": "E-16"
+        },
+        {
+          "id": "kachidoki",
+          "nameEn": "Kachidoki",
+          "nameJa": "勝どき",
+          "nameZh": "勝どき",
+          "code": "E-17"
+        },
+        {
+          "id": "tsukijishijo",
+          "nameEn": "Tsukijishijo",
+          "nameJa": "築地市場",
+          "nameZh": "築地市場",
+          "code": "E-18"
+        },
+        {
+          "id": "shiodome",
+          "nameEn": "Shiodome",
+          "nameJa": "汐留",
+          "nameZh": "汐留",
+          "code": "E-19"
+        },
+        {
+          "id": "daimon",
+          "nameEn": "Daimon",
+          "nameJa": "大門",
+          "nameZh": "大門",
+          "code": "E-20"
+        },
+        {
+          "id": "akabanebashi",
+          "nameEn": "Akabanebashi",
+          "nameJa": "赤羽橋",
+          "nameZh": "赤羽橋",
+          "code": "E-21"
+        },
+        {
+          "id": "azabu-juban",
+          "nameEn": "Azabu-juban",
+          "nameJa": "麻布十番",
+          "nameZh": "麻布十番",
+          "code": "E-22"
+        },
+        {
+          "id": "roppongi",
+          "nameEn": "Roppongi",
+          "nameJa": "六本木",
+          "nameZh": "六本木",
+          "code": "E-23"
+        },
+        {
+          "id": "aoyama-itchome",
+          "nameEn": "Aoyama-itchome",
+          "nameJa": "青山一丁目",
+          "nameZh": "青山一丁目",
+          "code": "E-24"
+        },
+        {
+          "id": "kokuritsu-kyogijo",
+          "nameEn": "Kokuritsu-kyogijo",
+          "nameJa": "国立競技場",
+          "nameZh": "国立競技場",
+          "code": "E-25"
+        },
+        {
+          "id": "yoyogi",
+          "nameEn": "Yoyogi",
+          "nameJa": "代々木",
+          "nameZh": "代々木",
+          "code": "E-26"
+        },
+        {
+          "id": "shinjuku",
+          "nameEn": "Shinjuku",
+          "nameJa": "新宿",
+          "nameZh": "新宿",
+          "code": "E-27"
+        },
+        {
+          "id": "tochomae",
+          "nameEn": "Tochomae",
+          "nameJa": "都庁前",
+          "nameZh": "都庁前",
+          "code": "E-28"
+        },
+        {
+          "id": "nishi-shinjuku-gochome",
+          "nameEn": "Nishi-shinjuku-gochome",
+          "nameJa": "西新宿五丁目",
+          "nameZh": "西新宿五丁目",
+          "code": "E-29"
+        },
+        {
+          "id": "nakano-sakaue",
+          "nameEn": "Nakano-sakaue",
+          "nameJa": "中野坂上",
+          "nameZh": "中野坂上",
+          "code": "E-30"
+        },
+        {
+          "id": "higashi-nakano",
+          "nameEn": "Higashi-nakano",
+          "nameJa": "東中野",
+          "nameZh": "東中野",
+          "code": "E-31"
+        },
+        {
+          "id": "nakai",
+          "nameEn": "Nakai",
+          "nameJa": "中井",
+          "nameZh": "中井",
+          "code": "E-32"
+        },
+        {
+          "id": "ochiai-minami-nagasaki",
+          "nameEn": "Ochiai-minami-nagasaki",
+          "nameJa": "落合南長崎",
+          "nameZh": "落合南長崎",
+          "code": "E-33"
+        },
+        {
+          "id": "shin-egota",
+          "nameEn": "Shin-egota",
+          "nameJa": "新江古田",
+          "nameZh": "新江古田",
+          "code": "E-34"
+        },
+        {
+          "id": "nerima",
+          "nameEn": "Nerima",
+          "nameJa": "練馬",
+          "nameZh": "練馬",
+          "code": "E-35"
+        },
+        {
+          "id": "toshimaen",
+          "nameEn": "Toshimaen",
+          "nameJa": "豊島園",
+          "nameZh": "豊島園",
+          "code": "E-36"
+        },
+        {
+          "id": "nerima-kasugacho",
+          "nameEn": "Nerima-kasugacho",
+          "nameJa": "練馬春日町",
+          "nameZh": "練馬春日町",
+          "code": "E-37"
+        },
+        {
+          "id": "hikarigaoka",
+          "nameEn": "Hikarigaoka",
+          "nameJa": "光が丘",
+          "nameZh": "光が丘",
+          "code": "E-38"
+        }
+      ],
+      "branches": []
+    }
+  ],
+  "stationComplexes": [
+    ["akasaka-mitsuke", "nagatacho"],
+    ["awajicho", "ogawamachi", "shin-ochanomizu"],
+    ["bakuro-yokoyama", "higashi-nihombashi"],
+    ["ginza", "ginza-itchome"],
+    ["hibiya", "yurakucho"],
+    ["kokkai-gijidomae", "tameike-sanno"],
+    ["naka-okachimachi", "ueno-hirokoji", "ueno-okachimachi"],
+    ["ningyocho", "suitengumae"],
+    ["shinjuku", "shinjuku-nishiguchi"],
+    ["shintomicho", "tsukiji"],
+    ["toranomon", "toranomon-hills"]
+  ]
+}

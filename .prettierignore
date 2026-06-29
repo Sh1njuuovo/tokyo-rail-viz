@@ -1,0 +1,5 @@
+node_modules
+dist
+src/data/n02Geometry.ts
+docs/tokyo-rail-viz.png
+LICENSES/CC-BY-4.0.txt
